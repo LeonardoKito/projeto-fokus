@@ -1,0 +1,11 @@
+document.querySelector -- Serve para buscar elementos da minha tela, podemos buscar
+
+document.querySelector('button') -- Procura o primeiro botão do documento
+document.querySelectorAll('button') -- Procura todos os botões do documento
+
+document.getElementsByClassName -- Pega o elemento pelo nome da classe
+document.getElementsByClassId -- Pega o elemento pelo id
+
+DOM (Documents Object Model)
+    - Junção de varios elementos como o arquivo HTML, CSS e JS que os navegadores utilizam para estruturar e manipular páginas web. Ele converte o código HTML em uma "árvore" de objetos, permitindo que linguagens como o JavaScript alterem o conteúdo, a estrutura e o estilo de um site de forma dinâmica.
+    - Ele que dará vida a pagina HTML estática tornando-a dinamica.
